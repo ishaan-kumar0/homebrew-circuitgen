@@ -5,8 +5,8 @@ Install CircuitGen, a Python library and CLI for generating circuit schematics f
 ## Install
 
 ```bash
-brew tap git-ishaan-kumar/circuitgen
-brew trust --cask git-ishaan-kumar/circuitgen/circuitgen
+brew tap ishaan-kumar0/circuitgen
+brew trust --cask ishaan-kumar0/circuitgen/circuitgen
 brew install --cask circuitgen
 ```
 
